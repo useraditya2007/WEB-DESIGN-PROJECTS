@@ -1,0 +1,97 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    height:640px;
+    margin:10px;
+    padding:10px ;
+    background-image:url(tourism-background.jpg);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+h1{
+    text-align:center;
+    color: blueviolet;
+}
+ 
+.logo{
+    font-size: 25px;
+    font-weight:bold;
+}
+
+#check{
+    display:none;
+}
+
+.navbar a{
+    text-decoration:none;
+}
+
+.navbar{
+    background-color:#333;
+    color:white;
+    justify-content: space-between;
+    display:flex;
+    padding:15px 0px;
+    flex-wrap:wrap;
+}
+
+.menu {
+    height:auto;
+    display:flex;
+    background-color: #333;
+    flex-direction:row;
+    gap:40px;
+}
+.menu a , .action a{
+    font-size:20px;
+    color:white;
+    font-size:25px;
+}
+
+.menu a:hover{
+    color:orange;
+}
+
+.action{
+    display:flex;
+    gap:15px;
+}
+
+.action a:hover{
+    color:orange;
+}
+
+.hamburger{
+    display:none;
+    font-size:25px;
+    cursor:pointer;
+
+}
+
+@media(max-width:768px){
+    .hamburger{
+        display:block;
+    }
+
+    .menu{
+        display:none;
+        width:100%;
+        flex-direction:column;
+        background-color:#333;
+        text-align:center;
+        padding:15px 0px;
+        gap:15px;
+        order:4;
+
+    }
+
+    #check:checked ~ .menu{
+        display:flex;
+    }
+}
+
+ul{
+    font-size:20px;
+    color:black;
+}
